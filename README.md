@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Joy Mirriam! 👋
 
-<!--
-**joymirriam/joymirriam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### IT Specialist | Aspiring Project Manager
 
-Here are some ideas to get you started:
+I'm an Information Technology specialist passionate about technology, web development and building practical digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies, solving problems and turning ideas into functional applications. I'm continuously developing my skills and looking forward to growing as a software developer.
+
+## 👩‍💻 About Me
+
+- 🎓 Completed my Bachelors in Information Technology.
+- 💻 Interested in Frontend Development, Software Development and Project Management.
+- 🌱 Continuously learning and improving my programming skills.
+- 🚀 Enjoy building practical projects and exploring new technologies.
+
+## 🛠️ Technologies & Tools
+
+- **Frontend:** HTML, CSS, JavaScript, React, Tailwind CSS
+- **Backend:** PHP, Node.js
+- **Databases:** MySQL, PostgreSQL, SQL
+- **Programming:** Java
+- **Tools:** Git, GitHub, VS Code, Android Studio
+
+## 📂 Featured Projects
+
+### GOInvest Rent Ease Finder
+A property rental platform featuring property browsing, enquiries and neighbourhood matching.
+
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
+
+[View Project](https://github.com/joymirriam/GOInvest-Rent-Ease-Finder)
+
+
+## 📫 Connect With Me
+
+- GitHub: [@joymirriam](https://github.com/joymirriam)
+
+---
+
+*Always learning. Always building. Always growing.* 🚀
